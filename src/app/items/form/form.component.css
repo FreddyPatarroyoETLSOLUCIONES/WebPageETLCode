@@ -1,0 +1,113 @@
+.formContent {
+    background-color: var(--card_container_color);
+    width: 100%;
+    border-radius: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+.formContent .title_form {
+    margin-bottom: 32px;
+}
+
+.formContent .title_form .title {
+    font-weight: var(--font_weight_semi_bold);
+    color: var(--text_color);
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+}
+
+.formContent .title_form p {
+    color: var(--text_color);
+    opacity: 0.6;
+    font-size: 0.8rem;
+}
+
+.formContent .form .form_item {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.formContent .form .form_item label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    color: var(--text_color);
+    font-size: 0.9rem;
+}
+
+.formContent .form .form_item textarea {
+    display: block;
+    min-height: 120px;
+    max-height: 160px;
+    resize: none;
+    overflow: auto;
+}
+
+.formContent .form .form_item input,
+.formContent .form .form_item textarea {
+    width: 100%;
+    min-width: unset;
+    max-width: unset;
+    border-radius: var(--box_border_radius_options);
+    padding: 12px 16px;
+    background: var(--background_input);
+    color: var(--text_color);
+    border: 1px solid transparent;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.formContent .form .form_item input:focus,
+.formContent .form .form_item textarea:focus {
+    border-color: var(--primary_color);
+}
+
+.formContent .form .form_item .custom_button {
+    display: block;
+    width: 100%;
+    margin-top: 28px;
+}
+
+.error_message {
+    color: var(--error_message);
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+
+.feedback_message {
+    padding: 14px 20px;
+    border-radius: var(--box_border_radius_options);
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    font-weight: var(--font_weight_semi_bold);
+}
+
+.success_message {
+    background-color: rgba(0, 177, 237, 0.15);
+    color: var(--primary_color);
+    border: 1px solid var(--primary_color);
+}
+
+.error_banner {
+    background-color: rgba(177, 0, 0, 0.1);
+    color: var(--error_message);
+    border: 1px solid var(--error_message);
+}
+
+.custom_button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+@media only screen and (max-width: 768px) {
+    .formContent {
+        width: calc(100vw - 40px);
+        padding: 36px 24px;
+        border-radius: var(--box_border_radius_options);
+        box-shadow: var(--box_shadow);
+        margin: 0 auto;
+    }
+}

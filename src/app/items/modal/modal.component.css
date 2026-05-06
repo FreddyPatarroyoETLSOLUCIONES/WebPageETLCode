@@ -1,0 +1,119 @@
+/* Overlay del modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Contenedor del modal */
+.modal-container {
+    background: var(--card_container_color, #ffffff);
+    border-radius: 12px;
+    padding: 24px;
+    min-width: 320px;
+    max-width: 450px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.3s ease;
+}
+
+/* Encabezado */
+.modal-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+/* Botón de cerrar */
+.modal-close-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted_text_color, #1D1E1C);
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.modal-close-btn:hover {
+    background: var(--background_input, #EDF9FF);
+    color: var(--primary_color, #00B1ED);
+}
+
+/* Cuerpo del modal */
+.modal-body {
+    margin-bottom: 24px;
+}
+
+.modal-message {
+    font-size: 1.1rem;
+    color: var(--text_color, #0D0E11);
+    text-align: center;
+    line-height: 1.6;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+    }
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 1200px) {
+    .modal-container {
+        min-width: 70%;
+        margin: 0 16px;
+    }
+
+    .modal-footer {
+        flex-direction: column;
+    }
+
+    .custom_button, .custom_button_secondary {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .modal-container {
+        min-width: 90%;
+        margin: 0 16px;
+    }
+
+    .modal-footer {
+        flex-direction: column;
+    }
+
+    .custom_button, .custom_button_secondary {
+        width: 100%;
+    }
+}

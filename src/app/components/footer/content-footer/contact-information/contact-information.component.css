@@ -1,0 +1,101 @@
+:host {
+    flex: 1;
+    display: block;
+}
+
+.contact_information {
+    width: 100%;
+    margin: auto;
+}
+
+.contact_information .title {
+    font-size: 2.2rem;
+    font-weight: var(--font_weight_extra_bold);
+    color: var(--text_color);
+    margin-bottom: 16px;
+}
+
+.contact_information .text {
+    color: var(--text_color);
+    margin-bottom: 50px;
+}
+
+.contact_information .content_contact {
+    width: 100%;
+}
+
+.contact_information .content_contact .row_info {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+.contact_information .content_contact .row_info .content_info {
+    margin: auto;
+    text-align: center;
+}
+
+.contact_information .content_contact .row_info .content_info .icon_circle {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: var(--primary_color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px auto;
+}
+
+.contact_information .content_contact .row_info .content_info .icon_circle img {
+    width: 26px;
+    height: 26px;
+    filter: brightness(0) invert(1);
+}
+
+.contact_information .content_contact .row_info .content_info p {
+    color: var(--text_color);
+    margin-top: 8px;
+}
+
+.contact_information .content_contact .row_info .content_info p.info {
+    opacity: 0.75;
+    font-size: 0.9rem;
+}
+
+@media only screen and (max-width: 1200px) {
+    .contact_information .title {
+        text-align: center;
+    }
+
+    .contact_information .text {
+        text-align: center;
+        width: 100%;
+        margin: auto;
+    }
+
+    .contact_information {
+        width: calc(100vw - 100px);
+        margin: 50px auto;
+    }
+
+    .contact_information .content_contact .row_info:last-child {
+        margin-left: 0;
+    }
+
+    .contact_information .content_contact .row_info .content_info {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media only screen and (max-width: 450px) {
+    .contact_information .content_contact .row_info {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
